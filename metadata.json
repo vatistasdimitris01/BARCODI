@@ -1,0 +1,5 @@
+{
+  "name": "Fast Barcode Scanner",
+  "description": "A simple and fast barcode scanner that exports to Excel with product names.",
+  "requestFramePermissions": ["camera"]
+}

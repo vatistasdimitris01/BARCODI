@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Custom styles for html5-qrcode reader */
+#reader {
+  border: none !important;
+}
+
+#reader video {
+  object-fit: cover !important;
+  border-radius: 1rem;
+}
+
+#reader__scan_region {
+  background: transparent !important;
+}
+
+#reader__dashboard {
+  display: none !important;
+}
+
+#reader__status_span {
+  display: none !important;
+}
+
+#reader img {
+  display: none !important;
+}
